@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #787682;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #555;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+.project {
+    border-left: 5px solid #333;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+/* ===== Dark Mode Styles ===== */
+body.dark-mode {
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: #e0e0e0;
+}
+
+/* Header */
+body.dark-mode header {
+    background: #111;
+}
+
+/* Navigation */
+body.dark-mode nav {
+    background: #1e1e1e;
+}
+
+body.dark-mode nav a {
+    color: #e0e0e0;
+}
+
+body.dark-mode nav a::after {
+    background: #8ab4f8;
+}
+
+/* Containers */
+body.dark-mode .container {
+    background: #1c1c1c;
+    color: #e0e0e0;
+}
+
+/* Projects */
+body.dark-mode .project {
+    background: #222;
+    border-left-color: #8ab4f8;
+}
+
+/* Buttons */
+body.dark-mode button {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+/* Inputs */
+body.dark-mode input,
+body.dark-mode textarea {
+    background: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+/* Footer */
+body.dark-mode footer {
+    background: #111;
+}
